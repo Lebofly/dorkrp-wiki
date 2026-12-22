@@ -1,0 +1,254 @@
+# The DorkRP wiki. Built with Zensical: https://zensical.org
+# Look at it on your own computer:  pip install zensical   then   zensical serve
+
+[project]
+site_name = "DorkRP Wiki"
+site_url = "https://lebofly.github.io/dorkrp-wiki/"
+site_description = "Everything about DorkRP, the city roleplay game for s&box: playing, building, running a server, and making addons."
+repo_url = "https://github.com/Lebofly/dorkrp-wiki"
+repo_name = "Lebofly/dorkrp-wiki"
+edit_uri = "edit/main/docs/"
+copyright = "DorkRP is made with s&amp;box and isn't affiliated with Facepunch or Valve."
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Play" = [
+    "play/index.md",
+    { "Controls" = "play/controls.md" },
+    { "Earning" = [
+      { "Jobs" = "play/jobs.md" },
+      { "Money" = "play/money.md" },
+      { "Bank" = "play/bank.md" },
+      { "Stocks" = "play/stocks.md" },
+    ] },
+    { "Law and crime" = [
+      { "Police" = "play/police.md" },
+      { "Mayor, laws and votes" = "play/mayor.md" },
+      { "Crime" = "play/crime.md" },
+      { "Weapons and gear" = "play/weapons.md" },
+    ] },
+    { "Living in the city" = [
+      { "Doors and property" = "play/property.md" },
+      { "Phone" = "play/phone.md" },
+      { "Chat and voice" = "play/chat.md" },
+      { "Skills" = "play/skills.md" },
+      { "Collectable cards" = "play/cards.md" },
+      { "The world around you" = "play/world.md" },
+    ] },
+  ] },
+  { "Activities" = [
+    "activities/index.md",
+    { "Work" = [
+      { "Fishing" = "activities/fishing.md" },
+      { "Mining" = "activities/mining.md" },
+      { "Weed growing" = "activities/weed.md" },
+    ] },
+    { "Crime" = [
+      { "Bank heist" = "activities/heist.md" },
+      { "Black market" = "activities/black-market.md" },
+      { "Vaults" = "activities/vaults.md" },
+    ] },
+    { "Fun" = [
+      { "Go-karts" = "activities/karts.md" },
+      { "Darts" = "activities/darts.md" },
+      { "Pool" = "activities/pool.md" },
+      { "Casino" = "activities/casino.md" },
+    ] },
+    { "Life" = [
+      { "Downed players" = "activities/downed.md" },
+      { "ID cards" = "activities/id-card.md" },
+    ] },
+  ] },
+  { "Build" = [
+    "build/index.md",
+    { "Toolgun tools" = "build/tools.md" },
+    { "Wiring" = "build/wiring.md" },
+    { "Wiring parts" = "build/parts.md" },
+    { "Shops and tills" = "build/shops.md" },
+    { "Screens" = "build/screens.md" },
+    { "Cameras, sound and light" = "build/media.md" },
+    { "Saving stations" = "build/stations.md" },
+  ] },
+  { "Run a server" = [
+    "server/index.md",
+    { "Setting up" = [
+      { "Server setup menu" = "server/setup.md" },
+      { "Jobs and shop" = "server/jobs-and-shop.md" },
+      { "Placing things on the map" = "server/map.md" },
+      { "Addons" = "server/addons.md" },
+      { "Theme" = "server/theme.md" },
+      { "Languages" = "server/languages.md" },
+    ] },
+    { "Looking after it" = [
+      { "Staff and ranks" = "server/staff.md" },
+      { "Moderation" = "server/moderation.md" },
+      { "Updates and restarts" = "server/updates.md" },
+      { "Files and backups" = "server/files.md" },
+      { "Linux server" = "server/linux.md" },
+      { "Database" = "server/database.md" },
+      { "Troubleshooting" = "server/troubleshooting.md" },
+    ] },
+  ] },
+  { "Make addons" = [
+    "addons/index.md",
+    { "Start here" = [
+      { "Quick start" = "addons/quick-start.md" },
+      { "How addons work" = "addons/how-it-works.md" },
+      { "Tutorial: a lemonade stand" = "addons/tutorial.md" },
+    ] },
+    { "The basics" = [
+      { "Events and rules" = "addons/events.md" },
+      { "Settings" = "addons/settings.md" },
+      { "Jobs, items and shop" = "addons/content.md" },
+      { "Chat commands" = "addons/commands.md" },
+      { "Players and money" = "addons/players.md" },
+    ] },
+    { "Things in the world" = [
+      { "Entities" = "addons/entities.md" },
+      { "Held items" = "addons/held-items.md" },
+      { "Models, sounds and pictures" = "addons/looks.md" },
+      { "Places on the map" = "addons/map-places.md" },
+      { "Wiring" = "addons/wiring.md" },
+      { "Vehicles" = "addons/vehicles.md" },
+    ] },
+    { "On the screen" = [
+      { "Pages, windows and HUD" = "addons/screens.md" },
+      { "Phone apps" = "addons/phone-apps.md" },
+    ] },
+    { "Data" = [
+      { "Networking" = "addons/networking.md" },
+      { "Saving" = "addons/saving.md" },
+      { "Leaderboards and flair" = "addons/leaderboards.md" },
+    ] },
+    { "Going further" = [
+      { "Joining in with the game" = "addons/game-systems.md" },
+      { "Recipes" = "addons/recipes.md" },
+      { "Tour of the bundled addons" = "addons/bundled.md" },
+    ] },
+    { "Finishing" = [
+      { "Script limits" = "addons/limits.md" },
+      { "Fixing problems" = "addons/debugging.md" },
+      { "Security and checklist" = "addons/security.md" },
+      { "Publishing" = "addons/publishing.md" },
+    ] },
+  ] },
+  { "Reference" = [
+    "reference/index.md",
+    { "Lists" = [
+      { "Commands" = "reference/commands.md" },
+      { "Settings" = "reference/settings.md" },
+      { "Addon settings" = "reference/addon-settings.md" },
+      { "Jobs" = "reference/jobs.md" },
+      { "Items" = "reference/items.md" },
+      { "Weapons" = "reference/weapons.md" },
+    ] },
+    { "Addon API" = [
+      { "Overview" = "reference/api/index.md" },
+      { "Addons, content and commands" = "reference/api/addons.md" },
+      { "Saved data and leaderboards" = "reference/api/data.md" },
+      { "Players" = "reference/api/players.md" },
+      { "Messages, votes and logs" = "reference/api/messages.md" },
+      { "Jobs, shop and ranks" = "reference/api/jobs.md" },
+      { "Things in the world" = "reference/api/entities.md" },
+      { "Things to hold" = "reference/api/held.md" },
+      { "Police, city and doors" = "reference/api/city.md" },
+      { "The map and placing things" = "reference/api/map.md" },
+      { "Pages, windows and HUD" = "reference/api/screens.md" },
+      { "The phone" = "reference/api/phone.md" },
+      { "Looks and sound" = "reference/api/looks.md" },
+      { "Building and wiring" = "reference/api/wiring.md" },
+      { "Vehicles" = "reference/api/vehicles.md" },
+      { "Server settings in code" = "reference/api/config.md" },
+    ] },
+    { "About" = [
+      { "Credits" = "credits.md" },
+    ] },
+  ] },
+]
+
+[project.theme]
+language = "en"
+logo = "images/logo.png"
+favicon = "images/favicon.png"
+features = [
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[project.theme.icon]
+repo = "fontawesome/brands/github"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[project.extra]
+generator = false
+
+[[project.extra.social]]
+icon = "lucide/gamepad-2"
+link = "https://sbox.game/flyinglizard/dorkrp"
+name = "Play DorkRP on s&box"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/Lebofly/dorkrp-wiki"
+name = "This wiki on GitHub"
+
+[project.validation]
+invalid_links = true
+invalid_link_anchors = true
+
+# No maths and no sub- or superscript: "$500" and "~" are ordinary text here.
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true

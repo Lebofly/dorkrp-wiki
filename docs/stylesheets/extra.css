@@ -1,0 +1,142 @@
+/* The colours of the game's own menus: asphalt, road paint and the blue of its buttons. */
+:root > * {
+  --md-primary-fg-color: #151719;
+  --md-primary-fg-color--light: #212729;
+  --md-primary-fg-color--dark: #0f1112;
+  --md-primary-bg-color: #f1f4f2;
+  --md-primary-bg-color--light: #f1f4f2b3;
+  --dork-paint: #f5c22e;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #191e20;
+  --md-default-bg-color--light: #191e20b3;
+  --md-default-bg-color--lighter: #191e204d;
+  --md-default-fg-color: #dbe1df;
+  --md-default-fg-color--light: #a9b3af;
+  --md-default-fg-color--lighter: #6d7874;
+  --md-default-fg-color--lightest: #ffffff14;
+  --md-code-bg-color: #13171a;
+  --md-code-fg-color: #dbe1df;
+  --md-typeset-a-color: #8fb1f5;
+  --md-accent-fg-color: #b3caff;
+  --md-accent-fg-color--transparent: #6891e01a;
+  --md-footer-bg-color: #101214;
+  --md-footer-bg-color--dark: #0c0e0f;
+  --dork-card: #212729;
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #2f5fb8;
+  --md-accent-fg-color: #1c4490;
+  --md-accent-fg-color--transparent: #6891e01a;
+  --dork-card: #f4f6f5;
+}
+
+/* A line of road paint under the header. */
+.md-header {
+  border-bottom: 2px solid var(--dork-paint);
+}
+
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h2 {
+  font-weight: 650;
+}
+
+/* Pictures of the game. */
+.md-typeset img[src*="images/"]:not([src*="logo"]):not([src*="mascot"]) {
+  border-radius: 0.4rem;
+}
+
+/* Tables: the first column is what somebody looks for, so commands and names in it stay in one piece where they can. */
+.md-typeset table:not([class]) {
+  font-size: 0.68rem;
+}
+
+.md-typeset table:not([class]) td {
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) td code {
+  overflow-wrap: break-word;
+}
+
+/* A table with nothing in its head: only the rows. */
+.md-typeset table:not([class]) thead:not(:has(th:not(:empty))) {
+  display: none;
+}
+
+/* The home page. */
+.dork-hero {
+  border-radius: 0.5rem;
+  display: flex;
+  margin: 0 0 1.6rem;
+  min-height: clamp(15rem, 34vw, 20rem);
+  overflow: hidden;
+  position: relative;
+}
+
+.md-typeset .dork-hero > p {
+  inset: 0;
+  margin: 0;
+  position: absolute;
+}
+
+.dork-hero img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.dork-hero__text {
+  align-self: flex-end;
+  background: linear-gradient(0deg, #0f1112f2 0%, #0f1112b8 65%, #0f111200 100%);
+  color: #f1f4f2;
+  padding: 3.6rem 1.4rem 1.2rem;
+  position: relative;
+  width: 100%;
+}
+
+/* Nothing to edit on it, and it's in the way of the picture. */
+.md-content:has(.dork-hero) .md-content__button {
+  display: none;
+}
+
+.md-typeset .dork-hero h1 {
+  color: #fff;
+  font-size: clamp(1.5rem, 4vw, 2.3rem);
+  margin: 0 0 0.3rem;
+}
+
+.md-typeset .dork-hero__text p {
+  margin: 0 0 0.8rem;
+  max-width: 34rem;
+}
+
+.md-typeset .dork-hero .md-button {
+  border-color: #f1f4f2;
+  color: #f1f4f2;
+  margin: 0 0.4rem 0.4rem 0;
+}
+
+.md-typeset .dork-hero .md-button--primary,
+.md-typeset .dork-hero .md-button:hover {
+  background-color: var(--dork-paint);
+  border-color: var(--dork-paint);
+  color: #151719;
+}
+
+.md-typeset .grid.cards > ul > li {
+  background: var(--dork-card);
+}
+
+/* Ids and setting names under what something is called. */
+.md-typeset td br + code {
+  white-space: nowrap;
+}
