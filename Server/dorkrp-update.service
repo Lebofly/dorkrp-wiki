@@ -1,0 +1,13 @@
+[Unit]
+Description=Download the newest s&box server
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=dorkrp
+EnvironmentFile=/etc/dorkrp-server.env
+ExecStart=/srv/dorkrp/bin/update.sh
+Nice=19
+CPUWeight=10
+IOSchedulingClass=idle

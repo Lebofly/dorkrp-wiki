@@ -8,7 +8,7 @@ description: Set up a dedicated DorkRP server on Debian or Ubuntu that starts it
 This sets up a dedicated server on 64-bit Debian or Ubuntu. It runs as a service, comes back after a crash and updates itself. You need room on the disk for s&box twice.
 
 !!! note "The files this page uses"
-    The scripts and the bridge program aren't available for download yet. This page will link to them when they are.
+    [Download the server scripts](https://lebofly.github.io/dorkrp-wiki/downloads/dorkrp-server.tar.gz), or [read them on GitHub](https://github.com/Lebofly/dorkrp-wiki/tree/main/Server) first. Step 5 downloads them for you.
 
 ## How updates work
 
@@ -52,16 +52,18 @@ Downloading and starting have been tried on a real Ubuntu 24.04 server. An s&box
     sudo chmod 600 /etc/dorkrp-server.env
     ```
 
-5. From the folder with the server files, install the scripts and services:
+5. Download the scripts and services, and install them:
 
     ```
+    curl -fsSL https://lebofly.github.io/dorkrp-wiki/downloads/dorkrp-server.tar.gz | tar -xz
+    cd Server
     sudo install -o dorkrp -g dorkrp -m 755 start.sh stop.sh update.sh /srv/dorkrp/bin/
     sudo install -o dorkrp -g dorkrp -m 644 common.sh /srv/dorkrp/bin/
     sudo cp dorkrp-server.service dorkrp-update.service dorkrp-update.timer /etc/systemd/system/
     sudo systemctl daemon-reload
     ```
 
-    If you copied the files from Windows, run `sed -i 's/\r$//' *.sh` first.
+    When there's a newer version of the scripts, do this step again and restart the server.
 
 6. Download s&box and start:
 

@@ -1,0 +1,21 @@
+[Unit]
+Description=DorkRP server
+Wants=network-online.target
+After=network-online.target dorkrp-bridge.service
+StartLimitIntervalSec=0
+
+[Service]
+User=dorkrp
+EnvironmentFile=/etc/dorkrp-server.env
+ExecStart=/srv/dorkrp/bin/start.sh
+ExecStop=/srv/dorkrp/bin/stop.sh
+Restart=always
+RestartSec=2
+TimeoutStopSec=40
+# Goes first when something else is busy, like an update being unpacked: a game that waits for the processor lags.
+CPUWeight=1000
+# Memory that was put on the disk takes far too long to get back.
+MemorySwapMax=0
+
+[Install]
+WantedBy=multi-user.target

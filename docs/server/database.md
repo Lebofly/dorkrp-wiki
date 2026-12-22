@@ -16,7 +16,7 @@ flowchart LR
 ```
 
 !!! note "The files this page uses"
-    The scripts and the bridge program aren't available for download yet. This page will link to them when they are.
+    [Download the bridge](https://lebofly.github.io/dorkrp-wiki/downloads/dorkrp-bridge.tar.gz), or [read its code on GitHub](https://github.com/Lebofly/dorkrp-wiki/tree/main/Bridge) first. Step 2 below downloads it for you.
 
 ## What's shared
 
@@ -37,9 +37,11 @@ The tables are made on the first connection.
 ## Set up the bridge
 
 1. Install the `aspnetcore-runtime-10.0` package. To build the bridge you also need the .NET 10 SDK.
-2. In the bridge's folder, build it and copy it into place:
+2. Download the bridge, build it and copy it into place:
 
     ```
+    curl -fsSL https://lebofly.github.io/dorkrp-wiki/downloads/dorkrp-bridge.tar.gz | tar -xz
+    cd Bridge
     dotnet publish -c Release -o publish
     sudo cp -r publish /opt/dorkrp-bridge
     sudo useradd --system --no-create-home dorkrp-bridge

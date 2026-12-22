@@ -1,0 +1,9 @@
+[Unit]
+Description=Look for a new s&box server
+
+[Timer]
+OnBootSec=10min
+OnUnitInactiveSec=15min
+
+[Install]
+WantedBy=timers.target

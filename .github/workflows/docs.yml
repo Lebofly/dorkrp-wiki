@@ -22,6 +22,11 @@ jobs:
           python-version: 3.x
       - run: pip install zensical==0.1.7
       - run: zensical build --clean --strict
+      # What the Linux and Database pages have people download.
+      - run: |
+          mkdir -p site/downloads
+          tar -czf site/downloads/dorkrp-server.tar.gz --owner=0 --group=0 Server
+          tar -czf site/downloads/dorkrp-bridge.tar.gz --owner=0 --group=0 Bridge
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
